@@ -1,33 +1,33 @@
+# Nafiul Hashem Adruha
+### Aspiring AI Engineer | Software Developer | Backend & AI Applications
+
 <div align="center">
 
-<!-- ===== HEADER BANNER ===== -->
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,50:302b63,100:24243e&height=200&section=header&text=Nafiul%20Hashem%20Adruha&fontSize=52&fontColor=ffffff&fontAlignY=38&desc=Frontend%20Developer%20%7C%20UI%20Craftsman%20%7C%20React%20Enthusiast&descAlignY=58&descSize=18&animation=fadeIn" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,50:302b63,100:24243e&height=200&section=header&text=Nafiul%20Hashem%20Adruha&fontSize=48&fontColor=ffffff&fontAlignY=38&desc=Building%20Software%20%7C%20Exploring%20AI%20%7C%20Solving%20Problems&descAlignY=60&descSize=17&animation=fadeIn" />
 
-<!-- ===== TYPING ANIMATION ===== -->
 <a href="https://github.com/NaFi619">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=22&pause=1000&color=A78BFA&center=true&vCenter=true&width=600&lines=Building+beautiful+UIs+with+React+%F0%9F%9A%80;Turning+designs+into+pixel-perfect+reality+%E2%9C%A8;Tailwind+CSS+enthusiast+%F0%9F%8E%A8;Always+learning%2C+always+building+%F0%9F%94%A5;Open+to+collaborations+%F0%9F%A4%9D" alt="Typing SVG" />
+<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=21&pause=1000&color=A78BFA&center=true&vCenter=true&width=650&lines=Aspiring+AI+Engineer+%F0%9F%A4%96;Exploring+Generative+AI+%26+LLMs+%F0%9F%A7%A0;Building+with+Python+%26+JavaScript+%F0%9F%90%8D;Backend+%26+Full-Stack+Development+%F0%9F%9A%80;Learning%2C+Building%2C+and+Growing+%F0%9F%94%A5" alt="Typing SVG" />
 </a>
 
 <br/>
 
-<!-- ===== SOCIAL BADGES ===== -->
-<p>
-  <a href="https://github.com/NaFi619">
-    <img src="https://img.shields.io/badge/GitHub-NaFi619-181717?style=for-the-badge&logo=github&logoColor=white" />
-  </a>
-  <a href="https://www.linkedin.com/in/nafiul-hashem-adruha-050697349/">
-    <img src="https://img.shields.io/badge/LinkedIn-Nafiul%20Hashem-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
-  </a>
-  <a href="https://www.youtube.com/@na_fi6402">
-    <img src="https://img.shields.io/badge/YouTube-@na__fi6402-FF0000?style=for-the-badge&logo=youtube&logoColor=white" />
-  </a>
-  <a href="https://x.com/adruha000">
-    <img src="https://img.shields.io/badge/X%20(Twitter)-@adruha000-000000?style=for-the-badge&logo=x&logoColor=white" />
-  </a>
-  <a href="mailto:adruha000@gmail.com">
-    <img src="https://img.shields.io/badge/Email-adruha000@gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
-  </a>
-</p>
+<a href="https://github.com/NaFi619">
+<img src="https://img.shields.io/badge/GitHub-NaFi619-181717?style=for-the-badge&logo=github&logoColor=white" />
+</a>
+<a href="https://www.linkedin.com/in/nafiul-hashem-adruha-050697349/">
+<img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+</a>
+<a href="mailto:adruha000@gmail.com">
+<img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
+</a>
+<a href="https://www.youtube.com/@na_fi6402">
+<img src="https://img.shields.io/badge/YouTube-Subscribe-FF0000?style=for-the-badge&logo=youtube&logoColor=white" />
+</a>
+<a href="https://x.com/adruha000">
+<img src="https://img.shields.io/badge/X-Follow-000000?style=for-the-badge&logo=x&logoColor=white" />
+</a>
+
+<br/>
 
 <img src="https://komarev.com/ghpvc/?username=NaFi619&style=for-the-badge&color=7C3AED&label=PROFILE+VIEWS" />
 
@@ -35,113 +35,156 @@
 
 ---
 
-## 🧑‍💻 About Me
+## 👨‍💻 About Me
 
-> *"Code is poetry — I write mine in React and Tailwind."*
+Hello! I'm **Nafiul Hashem Adruha**, a Computer Science and Engineering student at the **University of Information Technology and Sciences (UITS), Bangladesh**.
 
-I'm **Nafiul Hashem Adruha**, a passionate **Frontend Developer** based in Khilkhet, Dhaka 🇧🇩 — currently pursuing my **BSc in CSE** at the **University of Information Technology and Sciences (UITS)**. I craft clean, responsive, and visually engaging web interfaces that users love.
+I'm an aspiring **AI Engineer and Software Developer** interested in building intelligent applications, developing backend systems, and exploring how Artificial Intelligence can solve real-world problems.
 
-I believe great software starts with great UI — and I'm on a mission to bridge the gap between design and functionality, one component at a time. Whether it's a sleek landing page or a full-scale React application, I bring both precision and creativity to every pixel.
+My journey started with frontend development and web technologies. I'm now expanding my knowledge into Python, Generative AI, Large Language Models (LLMs), and AI-powered application development.
 
-<table>
-  <tr>
-    <td>🎓 <strong>Education</strong></td>
-    <td>BSc in CSE — UITS (Ongoing)</td>
-  </tr>
-  <tr>
-    <td>📍 <strong>Location</strong></td>
-    <td>Khilkhet, Dhaka, Bangladesh</td>
-  </tr>
-  <tr>
-    <td>🏆 <strong>Achievement</strong></td>
-    <td>University Chess Champion 🏅</td>
-  </tr>
-  <tr>
-    <td>🔭 <strong>Current Focus</strong></td>
-    <td>Building a full-featured React-based web platform</td>
-  </tr>
-  <tr>
-    <td>🌱 <strong>Learning</strong></td>
-    <td>Advanced React patterns, TypeScript & Next.js</td>
-  </tr>
-  <tr>
-    <td>💬 <strong>Ask me about</strong></td>
-    <td>React, Tailwind CSS, UI design, HTML/CSS best practices</td>
-  </tr>
-  <tr>
-    <td>📬 <strong>Contact</strong></td>
-    <td><a href="mailto:adruha000@gmail.com">adruha000@gmail.com</a></td>
-  </tr>
-</table>
+I believe the future belongs to engineers who understand both software fundamentals and the possibilities of AI.
+
+### 🎯 My Current Focus
+
+- 🤖 Exploring Artificial Intelligence and Generative AI.
+- 🧠 Learning Large Language Models (LLMs) and Prompt Engineering.
+- 🐍 Strengthening Python programming skills.
+- ⚙️ Exploring backend development with Node.js and Express.js.
+- 🌐 Learning to build AI-powered full-stack applications.
+- 📚 Improving Data Structures, Algorithms, and problem-solving skills.
+
+### 🎓 Background
+
+| Category | Details |
+|---|---|
+| Education | BSc in Computer Science & Engineering |
+| Institution | University of Information Technology and Sciences (UITS) |
+| Location | Dhaka, Bangladesh |
+| Academic Status | Final Year |
+| Scholarship | 15% Academic Scholarship |
+| Achievement | University Chess Champion |
+| Career Interest | AI Engineering, Backend & Software Development |
+| Availability | Junior / Internship Opportunities |
 
 ---
 
-## 🚀 Current Projects
+## 🧠 AI & Software Engineering Interests
 
 <div align="center">
 
-| Project | Description | Stack | Status |
-|--------|------------|-------|--------|
-| 🌐 **React Web Platform** | A feature-rich, component-driven web application built for real-world use | React, Tailwind CSS, JS ES6 | 🔨 In Progress |
-| 🎨 **UI Component Library** | Reusable, accessible UI components styled with Tailwind | React, Tailwind | 🧪 Experimenting |
-| 📹 **Dev Content Channel** | Sharing frontend tips, tutorials & project walkthroughs | YouTube | 🟢 Active |
+| 🤖 Artificial Intelligence | ⚙️ Software Engineering |
+|---|---|
+| Generative AI | Backend Development |
+| Large Language Models | REST API Development |
+| Prompt Engineering | Database Management |
+| AI Application Integration | Full-Stack Development |
+| Retrieval-Augmented Generation (RAG) | Software Architecture |
+| AI Agents and Automation | Problem Solving |
 
 </div>
 
 ---
 
-## 🛠️ Tech Stack
+## 🛠️ Technology Stack
+
+### 🐍 Programming Languages
 
 <div align="center">
 
-### 🎨 Frontend
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript%20ES6+-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind%20CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
+<img src="https://skillicons.dev/icons?i=python,js,cpp,java,mysql" />
 
-### 🧰 Tools & Workflow
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white)
-![Figma](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white)
-![npm](https://img.shields.io/badge/npm-CB3837?style=for-the-badge&logo=npm&logoColor=white)
-![Vite](https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white)
+</div>
+
+### 🤖 AI & Machine Learning
+
+<div align="center">
+
+<img src="https://img.shields.io/badge/Generative%20AI-Exploring-8A2BE2?style=for-the-badge&logo=openai&logoColor=white" />
+<img src="https://img.shields.io/badge/LLMs-Learning-412991?style=for-the-badge&logo=googlegemini&logoColor=white" />
+<img src="https://img.shields.io/badge/Prompt%20Engineering-Learning-6A5ACD?style=for-the-badge" />
+<img src="https://img.shields.io/badge/AI%20APIs-Exploring-0A7EA4?style=for-the-badge" />
+
+</div>
+
+### 🌐 Web Development
+
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=html,css,react,tailwind,nodejs,express" />
+
+</div>
+
+### 🗄️ Databases & Tools
+
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=mongodb,mysql,git,github,linux,vscode,figma,vite" />
+
+</div>
 
 ### 📚 Currently Exploring
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
+
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=typescript,nextjs,fastapi,docker" />
 
 </div>
 
 ---
 
-## 🏆 Achievements & Highlights
+## 🚀 Projects & Research
 
-<div align="center">
+### 1. DRFOS — Disaster-Resilient Framework
 
-```
-╔══════════════════════════════════════════════════════════╗
-║  🥇  University Chess Champion — UITS                   ║
-║  🚀  Built production-ready React web platforms          ║
-║  🎨  Mastered utility-first design with Tailwind CSS     ║
-║  📹  Creating dev content on YouTube (@na_fi6402)        ║
-║  📖  Pursuing BSc CSE — bridging theory & practice       ║
-╚══════════════════════════════════════════════════════════╝
-```
+**Focus:** Embedded Systems | Mesh Networking | Machine Learning
 
-</div>
+A final-year capstone research project exploring disaster-resilient communication through mesh networking and machine learning.
+
+- Working with distributed communication nodes.
+- Exploring communication in disaster-response scenarios.
+- Developing embedded-system components.
+- Investigating machine learning applications within the system.
+
+### 2. StockMaster — Inventory Management System
+
+**Technologies:** PHP | MySQL | Express.js
+
+An academic software development project focused on inventory and business management.
+
+- Role-based system architecture.
+- Admin, Employee, and Branch Admin functionality.
+- Inventory and branch management workflows.
+- Database-driven application development.
+
+### 3. TaskForge — Java OOP Project
+
+**Technologies:** Java | Object-Oriented Programming
+
+An academic project developed to apply object-oriented programming concepts and structured software development principles.
+
+### 4. AI-Powered Applications — Learning & Development
+
+**Focus:** Generative AI | Python | LLM Integration
+
+Currently exploring the development of AI-powered applications, including:
+
+- AI-powered document assistants.
+- LLM-based conversational applications.
+- AI API integration into web applications.
+- Intelligent automation and AI agents.
+
+*These are learning and development interests, not completed production projects.*
 
 ---
 
-## 📊 GitHub Stats
+## 📊 GitHub Analytics
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=NaFi619&show_icons=true&theme=tokyonight&border_color=7C3AED&title_color=A78BFA&icon_color=A78BFA&text_color=ffffff&bg_color=0d1117&hide_border=false&rank_icon=github" />
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=NaFi619&layout=compact&theme=tokyonight&border_color=7C3AED&title_color=A78BFA&text_color=ffffff&bg_color=0d1117&hide_border=false" />
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=NaFi619&show_icons=true&theme=tokyonight&border_color=7C3AED&title_color=A78BFA&icon_color=A78BFA&text_color=ffffff&bg_color=0d1117&rank_icon=github" />
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=NaFi619&layout=compact&theme=tokyonight&border_color=7C3AED&title_color=A78BFA&text_color=ffffff&bg_color=0d1117" />
 
 <br/>
 
@@ -151,72 +194,55 @@ I believe great software starts with great UI — and I'm on a mission to bridge
 
 ---
 
-## 📺 Content Creation
+## 🏆 Achievements
 
-<div align="center">
-
-| Platform | Handle | Content Focus |
-|----------|--------|---------------|
-| 🎬 YouTube | [@na_fi6402](https://www.youtube.com/@na_fi6402) | Frontend tutorials, React builds, UI tips |
-| 🐦 Twitter/X | [@adruha000](https://x.com/adruha000) | Dev thoughts, tips & tech takes |
-| 💼 LinkedIn | [Nafiul Hashem Adruha](https://www.linkedin.com/in/nafiul-hashem-adruha-050697349/) | Professional updates & articles |
-
-> 🎯 **On a mission** to make frontend development more accessible for Bengali devs and beyond.
-
-</div>
+- 🥇 University Chess Champion — UITS.
+- 🎓 Pursuing a BSc in Computer Science and Engineering.
+- 🚀 Academic experience in software and embedded-system development.
+- 🧠 Exploring Artificial Intelligence and modern software engineering.
 
 ---
 
-## 🤝 Let's Collaborate
+## 📺 Content & Community
+
+| Platform | Profile | Interest |
+|---|---|---|
+| YouTube | [@na_fi6402](https://www.youtube.com/@na_fi6402) | Technology and development content |
+| LinkedIn | [Nafiul Hashem Adruha](https://www.linkedin.com/in/nafiul-hashem-adruha-050697349/) | Professional networking |
+| X | [@adruha000](https://x.com/adruha000) | Technology and developer interests |
+| GitHub | [NaFi619](https://github.com/NaFi619) | Projects and open-source development |
+
+---
+
+## 🤝 Let's Connect
+
+I'm interested in connecting with developers, engineers, researchers, and technology enthusiasts.
+
+I'm open to:
+
+- Junior Software Engineering opportunities.
+- AI Application Development internships.
+- Backend and Full-Stack development opportunities.
+- Open-source collaborations.
+- Learning and research collaborations.
 
 <div align="center">
 
-I'm open to exciting opportunities! Here's what I bring to the table:
-
-| 💡 I Can Help With | 🤝 I'm Open To |
-|---|---|
-| Frontend architecture & best practices | 🧑‍🏫 Mentoring aspiring developers |
-| React component design | 🛠️ Open-source collaborations |
-| Tailwind CSS & responsive UI | 📢 Speaking at tech events |
-| Code reviews & UI feedback | 💼 Freelance/contract projects |
-
-<br/>
-
-**📬 Reach me at:** [adruha000@gmail.com](mailto:adruha000@gmail.com)
-
-<a href="https://www.linkedin.com/in/nafiul-hashem-adruha-050697349/">
-  <img src="https://img.shields.io/badge/Let's%20Connect%20on%20LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
-</a>
 <a href="mailto:adruha000@gmail.com">
-  <img src="https://img.shields.io/badge/Send%20me%20an%20Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
+<img src="https://img.shields.io/badge/Email%20Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
+</a>
+<a href="https://www.linkedin.com/in/nafiul-hashem-adruha-050697349/">
+<img src="https://img.shields.io/badge/Connect%20on%20LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
 </a>
 
-</div>
+<br/><br/>
 
----
+### 💭 My Philosophy
 
-## 🎓 Education
+> "First, solve the problem. Then, write the code — beautifully."
 
-<div align="center">
+**Learning every day. Building with purpose. Exploring the future of AI.**
 
-| 🎓 Degree | 🏛️ Institution | 📍 Location | 📅 Status |
-|-----------|--------------|------------|---------|
-| BSc in Computer Science & Engineering | University of Information Technology and Sciences (UITS) | Dhaka, Bangladesh | 🟢 Ongoing |
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:24243e,50:302b63,100:0f0c29&height=120&section=footer&fontSize=15&fontColor=A78BFA&text=Thanks%20for%20visiting!%20%E2%AD%90&fontAlignY=65&animation=fadeIn" />
 
 </div>
-
----
-
-<div align="center">
-
-### 💬 A Word I Live By
-
-> *"First, solve the problem. Then, write the code — beautifully."*
-
-<br/>
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:24243e,50:302b63,100:0f0c29&height=120&section=footer&fontSize=14&fontColor=A78BFA&text=Thanks%20for%20visiting!%20%E2%AD%90%20Star%20a%20repo%20if%20something%20helped%20you!&fontAlignY=65&animation=fadeIn" />
-
-</div>
-
-<!-- Last Updated: April 2026 -->
