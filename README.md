@@ -135,7 +135,17 @@ I believe the future belongs to engineers who understand both software fundament
 
 ## 🚀 Projects & Research
 
-### 1. DRFOS — Disaster-Resilient Framework
+### 1. DocuMind 
+
+**Focus:** RAG | Python | Generative AI | FAISS
+
+A personal projec.
+
+- Developing an AI-powered document question answering system using Retrieval-Augmented Generation (RAG)
+- Implementing PDF text extraction, semantic chunking, vector embeddings and similarity-based retrieval to generate
+- context-aware answers with source citations
+
+### 2. DRFOS — Disaster-Resilient Framework
 
 **Focus:** Embedded Systems | Mesh Networking | Machine Learning
 
@@ -146,7 +156,7 @@ A final-year capstone research project exploring disaster-resilient communicatio
 - Developing embedded-system components.
 - Investigating machine learning applications within the system.
 
-### 2. StockMaster — Inventory Management System
+### 3. StockMaster — Inventory Management System
 
 **Technologies:** PHP | MySQL | Express.js
 
@@ -157,13 +167,13 @@ An academic software development project focused on inventory and business manag
 - Inventory and branch management workflows.
 - Database-driven application development.
 
-### 3. TaskForge — Java OOP Project
+### 4. TaskForge — Java OOP Project
 
 **Technologies:** Java | Object-Oriented Programming
 
 An academic project developed to apply object-oriented programming concepts and structured software development principles.
 
-### 4. AI-Powered Applications — Learning & Development
+### 5. AI-Powered Applications — Learning & Development
 
 **Focus:** Generative AI | Python | LLM Integration
 
